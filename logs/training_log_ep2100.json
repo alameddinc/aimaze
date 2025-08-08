@@ -1,0 +1,9 @@
+{
+  "episode": 2100,
+  "avg_reward_p1": 353.9811214526197,
+  "avg_reward_p2": 351.53518881911936,
+  "win_rate_p1": 0.09,
+  "win_rate_p2": 0.04,
+  "draw_rate": 0.87,
+  "timestamp": "2025-08-08T12:55:22.895977"
+}

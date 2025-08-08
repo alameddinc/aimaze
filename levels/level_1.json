@@ -1,1 +1,1 @@
-{"platforms": [], "v_platforms": [], "movable_blocks": [], "exit_pos": [740, 540], "spawn1_pos": [100, 400], "spawn2_pos": [200, 400]}
+{"platforms": [], "v_platforms": [[680, 540, 20, 60], [80, 540, 20, 60], [160, 540, 20, 60], [260, 540, 20, 60]], "movable_blocks": [], "exit_pos": [740, 540], "spawn1_pos": [100, 400], "spawn2_pos": [200, 400]}
